@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>French Chill Radio 24/7</title>
+<meta name="description" content="24/7 French Chill Music - Paris Café Vibes, Study, Sleep, Relax">
+
+<style>
+body {
+    margin:0;
+    font-family: Arial, sans-serif;
+    background:#0b0b0b;
+    color:white;
+    text-align:center;
+}
+
+/* HEADER */
+header {
+    padding:30px;
+    background:#111;
+}
+
+h1 {
+    font-size:42px;
+    color:#00e5ff;
+    margin:0;
+}
+
+p {
+    color:#aaa;
+}
+
+/* LIVE SECTION */
+.live {
+    margin-top:20px;
+}
+
+.live iframe {
+    width:85%;
+    height:450px;
+    border-radius:12px;
+    border:none;
+    box-shadow:0 0 25px rgba(0,255,255,0.2);
+}
+
+/* GRID */
+.videos {
+    margin-top:40px;
+    padding:20px;
+}
+
+.grid {
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:15px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card {
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover {
+    background:#2a2a2a;
+    transform:scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    margin-top:40px;
+    padding:20px;
+    color:#666;
+    font-size:14px;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>🇫🇷 French Chill Radio</h1>
+    <p>24/7 Paris Café • Study • Sleep • Relax</p>
+</header>
+
+<!-- 🔴 LIVE STREAM -->
+<section class="live">
+    <h2>🔴 LIVE STREAM</h2>
+
+    <iframe 
+        src="https://www.youtube.com/embed/live_stream?channel=UC68-s3x183roECfGS4VYOTw"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<!-- 🎬 VIDEO LIST -->
+<section class="videos">
+    <h2>🎬 Video Archive</h2>
+
+    <div class="grid">
+        <div class="card">🌧️ Rain in Paris</div>
+        <div class="card">☕ French Café Morning</div>
+        <div class="card">🌙 Night Drive Paris</div>
+        <div class="card">🎧 Study in Paris</div>
+        <div class="card">💖 Romantic Café</div>
+        <div class="card">🚶 Walking in Paris</div>
+    </div>
+</section>
+
+<footer>
+    © 2026 French Chill Radio | All rights reserved
+</footer>
+
+</body>
+</html>
