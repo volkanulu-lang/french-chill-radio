@@ -1,0 +1,53 @@
+body {
+    margin:0;
+    font-family: Arial;
+    background:#0b0b0b;
+    color:white;
+    text-align:center;
+}
+
+header {
+    padding:30px;
+    background:#111;
+}
+
+h1 {
+    font-size:40px;
+    color:#00e5ff;
+}
+
+.live iframe {
+    width:80%;
+    height:400px;
+    border-radius:12px;
+    margin-top:20px;
+}
+
+.videos {
+    padding:30px;
+}
+
+.grid {
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:15px;
+    max-width:1000px;
+    margin:auto;
+}
+
+.card {
+    background:#1a1a1a;
+    padding:20px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.card:hover {
+    background:#2a2a2a;
+    transform:scale(1.05);
+}
+
+footer {
+    padding:20px;
+    color:#777;
+}
